@@ -291,7 +291,7 @@ This method deletes an existing record of multiple posts. If records does not ex
 **Expects**
 - Authenticated Request
 - Method: DELETE
-- Endpoint: /api/posts/delete/posts?id=1&id=2&id=3
+- Endpoint: /api/posts/delete?id=1&id=2&id=3
 
 **Provides**
 - The JSON object for success or error message.
