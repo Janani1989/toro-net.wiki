@@ -135,7 +135,7 @@ This method deletes an existing record of a user. If record does not exist then 
 - Endpoint: `/api/user/delete?id=<user_id>`
 
 **Provides**
-            - The JSON object for success or error message.
+- The JSON object for success or error message.
 
 Example:
 
