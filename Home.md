@@ -27,6 +27,33 @@ Example:
     "fullname" : "Michaels Jones"}
 ]
 ```
+
+## List partial users based on degree of friendship
+
+This method provides a listing of users in the database based on the degree of friendship for a given user.  If none exist, an empty array is returned, otherwise a `200` (OK) is returned.
+
+**Expects**
+- Authenticated request
+- Method: `GET`
+- Endpoint: `/api/users/list?email=<user_email>&degree=6`
+
+**Provides**
+- List of all users in the system who are within the mentioned degree for a given user.
+
+Example: 
+
+```json
+[ { "id" : "123",
+    "username" : "joe",
+    "email" : "joe@mail.com",
+    "fullname" : "Joseph Jones"},
+{ "id" : "234",
+    "username" : "mike",
+    "email" : "mike@mail.com",
+    "fullname" : "Michaels Jones"}
+]
+```
+
 ## Create Single
 This method generates a record for the user in the database. Returns 201(Created) if successful, `406` (Not acceptable) or `500` (Internal Server Error), `507` (Insufficient Storage Error) otherwise.
 
