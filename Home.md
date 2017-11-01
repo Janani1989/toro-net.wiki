@@ -133,7 +133,7 @@ This method provides the record of a single user. If none exists returns `204`(N
 **Expects**
 - Authenticated request
 - Method : `GET`
-- Endpoint: `/users/?email=<user_email>`
+- Endpoint: `/api/users/?email=<user_email>`
 
 **Provides**
 - The json object containing the user record.
@@ -186,7 +186,7 @@ This method deletes an existing record of a user. If record does not exist then 
 **Expects**
 - Authenticated Request
 - Method: `DELETE`
-- Endpoint: `/api/user/delete?id=<user_id>`
+- Endpoint: `/api/users/delete?id=<user_id>`
 
 **Provides**
 - The JSON object for success or error message.
@@ -259,7 +259,7 @@ RESPONSE OBJECT:
   
 - Authenticated Request
 - Method: `GET`
-- Endpoint: `/posts/?postid=<posts_id>`
+- Endpoint: `/api/posts/?postid=<posts_id>`
 
 **Provides**
          
@@ -289,7 +289,7 @@ Example:
 **Expects**
 - Authenticated Request
 - Method: `POST`
-- Endpoint: `/api/posts/update/?post=<post_id>`
+- Endpoint: `/api/posts/update?post=<post_id>`
 
 **Provides**
 - The JSON object for success or error message.
