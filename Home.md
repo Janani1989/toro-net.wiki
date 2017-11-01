@@ -414,10 +414,10 @@ This method provides a listing of posts from the database based on the range of 
 **Expects**
 - Authenticated request
 - Method: `GET`
-- Endpoint: `/api/posts/list?postid&from=201710301200=<post_id>&to=201710301400`
+- Endpoint: `/api/posts/list?userid=<user_id>&from=201710301200&to=201710301400`
 
 **Provides**
-- List of all posts in the system who are within the range of dates specified in FROM and TO.
+- List of all posts in the system for a given user which are within the range of dates specified in FROM and TO.
 
 Example: 
 
