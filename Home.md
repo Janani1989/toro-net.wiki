@@ -92,7 +92,7 @@ Example:
 "displayName": "john",
 "username": "JohnT",
 "email": "jtran@csudh.edu"
-"avatar": "image.png"
+"avatar" : "image.png"
 }
 ```
 ## Update Single
