@@ -261,9 +261,9 @@ Example:
     This method deletes an existing record of a post. If record does not exist then returns 204(No Content), returns 200(OK) when successful, or if not authorized 401(Unauthorized).
 
 **Expects**
-           - Authenticated Request
-           - Method: DELETE
-           - Endpoint: /api/posts/delete?id=<post_id>
+- Authenticated Request
+- Method: DELETE
+- Endpoint: /api/posts/delete?id=<post_id>
 
 **Provides**
            - The JSON object for success or error message.
