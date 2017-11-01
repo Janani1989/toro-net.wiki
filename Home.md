@@ -160,9 +160,9 @@ Example:
  This method generates a record for a post in the database. Returns 201(Created) if successful, 406 (Not acceptable), 500 (Internal Server Error), 507 (Insufficient Storage Error), 413 (Payload Too Large) if content exceeds limits, 415 (Unsupported Media Type) if user inserts unknown characters.  
    
 ** Expects **
-            Authenticated Request
-            Method: POST
-            Endpoint: /api/posts/create
+          -  Authenticated Request
+          -  Method: POST
+          -  Endpoint: /api/posts/create
 
 ** Provides **
 
