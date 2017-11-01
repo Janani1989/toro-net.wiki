@@ -288,7 +288,7 @@ Example:
         
 **Expects**
   
-Authenticated Request
+- Authenticated Request
 Method: GET
 Endpoint: /api/posts?search=<search_text>
 
@@ -307,7 +307,7 @@ Example:
 },
 {
     "title"  : "title-of-post",
-    "content": text/media,
+    "content": "text/media",
     "username": "Joe",
     "timestamp": "10-29-2017 11:30:00PM"
 }
