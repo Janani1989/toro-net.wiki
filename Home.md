@@ -308,6 +308,7 @@ Example:
 "code": 204,
 "message": "Posts record doesn't exist!"
 }
+```
 
 ## List all Posts based on keyword search
         
