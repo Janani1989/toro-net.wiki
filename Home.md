@@ -266,7 +266,7 @@ Example:
 - Endpoint: /api/posts/delete?id=<post_id>
 
 **Provides**
-           - The JSON object for success or error message.
+- The JSON object for success or error message.
             
 Example:
 `200` OK
