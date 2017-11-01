@@ -130,9 +130,9 @@ Example:
 This method deletes an existing record of a user. If record does not exist then returns 204(No Content) or returns 200(OK) when successful.
    
 **Expects**
-            - Authenticated Request
-            - Method: `DELETE`
-            - Endpoint: `/api/user/delete?id=<user_id>`
+- Authenticated Request
+- Method: `DELETE`
+- Endpoint: `/api/user/delete?id=<user_id>`
 
 **Provides**
             - The JSON object for success or error message.
@@ -202,13 +202,13 @@ RESPONSE OBJECT:
         
 **Expects**
   
-- Authenticated Request
-- Method: `GET`
-- Endpoint: `/posts/?postid=<posts_id>`
+Authenticated Request
+Method: `GET`
+Endpoint: `/posts/?postid=<posts_id>`
 
 **Provides**
          
-- The JSON object containing the post record.
+The JSON object containing the post record.
             
 Example:
 `302` Found
@@ -232,12 +232,12 @@ Example:
     This method updates an existing record of a post. If none exists returns 204(No Content) if success, returns 200(OK), or if not authorized 401(Unauthorized).
     
 **Expects**
-            - Authenticated Request
-            - Method: `POST`
-            - Endpoint: `/api/posts/update/?post=<post_id>`
+            Authenticated Request
+            Method: `POST`
+            Endpoint: `/api/posts/update/?post=<post_id>`
 
 **Provides**
-            - The JSON object for success or error message.
+            The JSON object for success or error message.
             
 Example:
                 
