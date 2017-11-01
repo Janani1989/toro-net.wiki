@@ -176,7 +176,7 @@ Example:
 ```json
 {
  "code": 204,
- "message": "User  record doesn't exist!"
+ "message": "User record doesn't exist!"
 }
 ```
 ## Delete Single
@@ -205,7 +205,7 @@ Example:
 ```json
 {
  "code": 204,
- "message": "User  record doesn't exist!"
+ "message": "User record doesn't exist!"
 } 
 ```                                     
 # `/posts/`
