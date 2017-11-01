@@ -303,7 +303,11 @@ Example:
 "code": 200,
 "message": "success"
 }
+```
+
 `204` No content
+
+```json
 {
 "code": 204,
 "message": "Posts record doesn't exist!"
