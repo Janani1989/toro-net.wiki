@@ -167,7 +167,8 @@ Example:
 
 ** Provides **
 
-            Success if post is created or error code if there is a problem.
+- Success if post is created or error code if there is a problem.
+
 Example:
 
 REQUEST OBJECT:
@@ -232,12 +233,12 @@ Example:
     This method updates an existing record of a post. If none exists returns 204(No Content) if success, returns 200(OK), or if not authorized 401(Unauthorized).
     
 **Expects**
-            - Authenticated Request
-            - Method: `POST`
-            - Endpoint: `/api/posts/update/?post=<post_id>`
+- Authenticated Request
+- Method: `POST`
+- Endpoint: `/api/posts/update/?post=<post_id>`
 
 **Provides**
-            - The JSON object for success or error message.
+- The JSON object for success or error message.
             
 Example:
                 
