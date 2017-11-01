@@ -406,6 +406,7 @@ Example:
  "code": 204,
  "message": "Post record doesn't exist!"
 }
+```
 ## List partial list of posts based on specified range of dates.
 
 This method provides a listing of posts from the database based on the range of dates provide in the fields FROM and TO. If none exist, an empty array is returned, otherwise a `200` (OK) is returned.
