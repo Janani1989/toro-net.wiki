@@ -54,6 +54,33 @@ Example:
 ]
 ```
 
+## List partial users based on keyword search
+
+This method provides a listing of users in the database based on a keyword that is searched on the first name and the last name of the users in the system.  If none exist, an empty array is returned, otherwise a `200` (OK) is returned.
+
+**Expects**
+- Authenticated request
+- Method: `GET`
+- Endpoint: `/api/users/list?search=<search_text>`
+
+**Provides**
+- List of all users in the system whose first name/last name contains the keyword text.
+
+Example: 
+
+/api/users/list?search="joseph"
+```json
+[ { "id" : "123",
+    "username" : "joe",
+    "email" : "joe@mail.com",
+    "fullname" : "Joseph Jones"},
+{ "id" : "234",
+    "username" : "jjoseph",
+    "email" : "jose@mail.com",
+    "fullname" : "Jeni Joseph"}
+]
+```
+
 ## Create Single
 This method generates a record for the user in the database. Returns 201(Created) if successful, `406` (Not acceptable) or `500` (Internal Server Error), `507` (Insufficient Storage Error) otherwise.
 
