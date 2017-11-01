@@ -86,15 +86,15 @@ RESPONSE OBJECT:
 `201` Created
 ```json
 {
-"code": 201,
-"message": "success"
+ "code": 201,
+ "message": "success"
 }
 ```
 
 `406` Unacceptable
 ```json
 {
-"code": 406,
+ "code": 406,
  "message": "User Already Exists!"
 }
 ```
@@ -116,10 +116,10 @@ Example:
 `302` Found
 ```json
 {
-"displayName": "john",
-"username": "JohnT",
-"email": "jtran@csudh.edu",
-"avatar": "image.png"
+ "displayName": "john",
+ "username": "JohnT",
+ "email": "jtran@csudh.edu",
+ "avatar": "image.png"
 }
 ```
 
@@ -140,8 +140,8 @@ Example:
 `200` OK
 ```json
 {
-"code": 200,
-"message": "success"
+ "code": 200,
+ "message": "success"
 }
 ```
 
@@ -177,8 +177,8 @@ Example:
 `204` No content
 ```json
 {
-     "code": 204,
-     "message": "User  record doesn't exist!"
+ "code": 204,
+ "message": "User  record doesn't exist!"
 } 
 ```                                     
 # `/posts/`
@@ -187,12 +187,12 @@ Example:
         
  This method generates a record for a post in the database. Returns 201(Created) if successful, 406 (Not acceptable), 500 (Internal Server Error), 507 (Insufficient Storage Error), 413 (Payload Too Large) if content exceeds limits, 415 (Unsupported Media Type) if user inserts unknown characters.  
    
-** Expects **
+**Expects**
 - Authenticated Request
 - Method: `POST`
 - Endpoint: `/api/posts/create`
 
-** Provides **
+**Provides**
 
 - Success if post is created or error code if there is a problem.
 
@@ -317,8 +317,8 @@ This method deletes an existing record of multiple posts. If records does not ex
 
 **Expects**
 - Authenticated Request
-- Method: DELETE
-- Endpoint: /api/posts/delete?id=1&id=2&id=3
+- Method: `DELETE`
+- Endpoint: `/api/posts/delete?id=1&id=2&id=3`
 
 **Provides**
 - The JSON object for success or error message.
