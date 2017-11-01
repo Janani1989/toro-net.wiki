@@ -289,14 +289,13 @@ Example:
      This method provides a list of all posts that contain the keyword used for searching. If none exist, then return 204(No Content) or return 302(Found).
         
 **Expects**
-  
-- Authenticated Request
-- Method: GET
-- Endpoint: /api/posts?search=<search_text>
+ - Authenticated Request
+ - Method: DELETE
+ - Endpoint: /api/posts/delete?id=<post_id>
 
 **Provides**
-         
-- The JSON object containing an array of posts.
+ - The JSON object for success or error message.
+            
             
 Example:
 
