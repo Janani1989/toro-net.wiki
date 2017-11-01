@@ -172,7 +172,7 @@ Example:
 REQUEST OBJECT:
 ```json
 {
-username : "user1",
+"username" : "user1",
 title : "title1",
 content : text/media,
 timestamp: DateTime
