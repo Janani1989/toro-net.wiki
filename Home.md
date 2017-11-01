@@ -405,4 +405,27 @@ Example:
 {
  "code": 204,
  "message": "Post record doesn't exist!"
-}       
+}
+## List partial list of posts based on specified range of dates.
+
+This method provides a listing of posts from the database based on the range of dates provide in the fields FROM and TO. If none exist, an empty array is returned, otherwise a `200` (OK) is returned.
+
+**Expects**
+- Authenticated request
+- Method: `GET`
+- Endpoint: `/api/posts/list?postid&from=201710301200=<post_id>&to=201710301400`
+
+**Provides**
+- List of all posts in the system who are within the range of dates specified in FROM and TO.
+
+Example: 
+
+```json
+[ { "title" : "Hello World!",
+    "content" : "ground is shaking",
+    "username" : "joe@shmoe.com"},
+{  "title" : "Did you feel it?",
+    "content" : "earthquake 7.1!",
+    "username" : "alfred@csudh.com"}
+]
+```
