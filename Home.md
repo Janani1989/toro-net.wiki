@@ -92,7 +92,7 @@ Example:
 "displayName": "john",
 "username": "JohnT",
 "email": "jtran@csudh.edu"
-"avatar" : "image.png"
+"avatar" : <image>
 }
 ```
 ## Update Single
@@ -302,13 +302,13 @@ Example:
 [{
     "title"  : "title-of-post",
     "content": "text",
-    "username": "JohnT"
-    "timestamp": 10-27-2017 11:30:00AM
+    "username": "JohnT",
+    "timestamp": "10-27-2017 11:30:00AM"
 },
 {
     "title"  : "title-of-post",
     "content": text/media,
-    "username": "Joe"
+    "username": "Joe",
     "timestamp": "10-29-2017 11:30:00PM"
 }
 ]
