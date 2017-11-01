@@ -202,10 +202,10 @@ REQUEST OBJECT:
 
 ```json
 {
-"username" : "user1",
-"title" : "title1",
-"content" : "text/media",
-"timestamp": "DateTime"
+ "username" : "user1",
+ "title" : "title1",
+ "content" : "text/media",
+ "timestamp": "DateTime"
 }
 ```
 
@@ -213,15 +213,15 @@ RESPONSE OBJECT:
 `201` Created
 ```json
 {
-"code": 201,
-"message": "success"
+ "code": 201,
+ "message": "success"
 }
 ```
 `413` Payload too large
 ```json
 {
-"code": 413,
-"message": "Maximum size exceeded!"
+ "code": 413,
+ "message": "Maximum size exceeded!"
 }
 ```    
 ## Read Post   
@@ -242,16 +242,16 @@ Example:
 `302` Found
 ```json
 {
-"title"  : "title-of-post",
-"content": "text",
-"username": "JohnT"
+ "title"  : "title-of-post",
+ "content": "text",
+ "username": "JohnT"
 }
 ```
 `204` No content
 ```json
 {
-"code": 204,
-"message": "Post record doesn't exist!"
+ "code": 204,
+ "message": "Post record doesn't exist!"
 }
 ```
 
@@ -272,16 +272,16 @@ Example:
 `200` OK
 ```json
 {
-"code": 200,
-"message": "success"
+ "code": 200,
+ "message": "success"
 }
 ```
 
 `204` No content
 ```json
 {
-"code": 204,
-"message": "Post record doesn't exist!"
+ "code": 204,
+ "message": "Post record doesn't exist!"
 }
 ```         
    
@@ -300,15 +300,15 @@ Example:
 `200` OK
 ```json
 {
-"code": 200,
-"message": "success"
+ "code": 200,
+ "message": "success"
  }
 ```
 `204` No content
 ```json
 {
-"code": 204,
-"message": "Post record doesn't exist!"
+ "code": 204,
+ "message": "Post record doesn't exist!"
 }
 ```
 ## Deleting Multiple Posts
@@ -327,8 +327,8 @@ Example:
 `200` OK
 ```json
 {
-"code": 200,
-"message": "success"
+ "code": 200,
+ "message": "success"
 }
 ```
 
@@ -336,8 +336,8 @@ Example:
 
 ```json
 {
-"code": 204,
-"message": "Posts record doesn't exist!"
+ "code": 204,
+ "message": "Posts record doesn't exist!"
 }
 ```
 
@@ -359,23 +359,23 @@ Example:
 `302` Found
 ```json
 [{
-"title"  : "title-of-post",
-"content": "text",
-"username": "JohnT",
-"timestamp": "10-27-2017 11:30:00AM"
+  "title"  : "title-of-post",
+  "content": "text",
+  "username": "JohnT",
+  "timestamp": "10-27-2017 11:30:00AM"
 },
-{
-"title"  : "title-of-post",
-"content": "text/media",
-"username": "Joe",
-"timestamp": "10-29-2017 11:30:00PM"
-}
+ {
+  "title"  : "title-of-post",
+  "content": "text/media",
+  "username": "Joe",
+  "timestamp": "10-29-2017 11:30:00PM"
+ }
 ]
 ```
 
 `204` No content
 ```json
 {
-"code": 204,
-"message": "Post record doesn't exist!"
+ "code": 204,
+ "message": "Post record doesn't exist!"
 }       
