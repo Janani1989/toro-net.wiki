@@ -309,7 +309,7 @@ Example:
     "title"  : "title-of-post",
     "content": text/media,
     "username": "Joe"
-    "timestamp": 10-29-2017 11:30:00PM
+    "timestamp": 10-29-2017 11':'30:00PM
 }
 ]
 ```
