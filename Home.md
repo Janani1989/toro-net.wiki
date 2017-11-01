@@ -284,6 +284,30 @@ Example:
                  "message": "Post record doesn't exist!"
 }
 ```
+## Deleting Multiple Posts
+
+This method deletes an existing record of multiple posts. If records does not exist then returns 204(No Content), returns 200(OK) when successful, or if not authorized 401(Unauthorized).
+
+**Expects**
+- Authenticated Request
+- Method: DELETE
+- Endpoint: /api/posts/delete/posts?id=1&id=2&id=3
+
+**Provides**
+- The JSON object for success or error message.
+Example:
+
+`200` OK
+```json
+{
+"code": 200,
+"message": "success"
+}
+`204` No content
+{
+"code": 204,
+"message": "Posts record doesn't exist!"
+}
 
 ## List all Posts based on keyword search
         
