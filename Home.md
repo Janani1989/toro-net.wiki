@@ -35,7 +35,7 @@ This method provides a listing of users in the database based on the degree of f
 **Expects**
 - Authenticated request
 - Method: `GET`
-- Endpoint: `/api/users/list?email=<user_email>&degree=6`
+- Endpoint: `/api/users/list/<uuid>/<degree>/[<cut_off>]`
 
 **Provides**
 - List of all users in the system who are within the mentioned degree for a given user.
@@ -61,14 +61,14 @@ This method provides a listing of users in the database based on a keyword that 
 **Expects**
 - Authenticated request
 - Method: `GET`
-- Endpoint: `/api/users/list?search=<search_text>`
+- Endpoint: `/api/users/list/<keyword>`
 
 **Provides**
 - List of all users in the system whose first name/last name contains the keyword text.
 
 Example: 
 
-/api/users/list?search="joseph"
+/api/users/list/<keyword>
 ```json
 [ { "id" : "123",
     "username" : "joe",
@@ -87,7 +87,7 @@ This method generates a record for the user in the database. Returns 201(Created
 **Expects**
 - Authenticated request
 - Method: `POST`
-- Endpoint: `/api/users/register`
+- Endpoint: `/api/admin/users/privilege`
 
 **Provides**
 - Success or error code
@@ -101,6 +101,7 @@ REQUEST OBJECT:
  "displayName" : "joe",
  "username" : "joe1",
  "email" : "joe1@gmail.com",
+ "uuid" : "idone",
  "password" : "qiyh4XPJGsOZ2MEAyLkfWqeQ",
  "question1" : "answer1",
  "question2" : "answer2",
@@ -133,7 +134,7 @@ This method provides the record of a single user. If none exists returns `204`(N
 **Expects**
 - Authenticated request
 - Method : `GET`
-- Endpoint: `/api/users/?email=<user_email>`
+- Endpoint: `/api/users/uuid`
 
 **Provides**
 - The json object containing the user record.
@@ -157,7 +158,7 @@ This method updates an existing record of a user. If none exists returns `204` o
 **Expects**
 - Authenticated request
 - Method : `POST`
-- Endpoint: `/api/users/update?id=<user_id>`
+- Endpoint: `/api/users/update/uuid`
 
 **Provides**
 - The json object for action successful or error message if update couldn't be performed.
@@ -186,7 +187,7 @@ This method deletes an existing record of a user. If record does not exist then 
 **Expects**
 - Authenticated Request
 - Method: `DELETE`
-- Endpoint: `/api/users/delete?id=<user_id>`
+- Endpoint: `/api/users/delete/uuid`
 
 **Provides**
 - The JSON object for success or error message.
@@ -259,7 +260,7 @@ RESPONSE OBJECT:
   
 - Authenticated Request
 - Method: `GET`
-- Endpoint: `/api/posts/?postid=<posts_id>`
+- Endpoint: `/api/posts/post=<posts_id>`
 
 **Provides**
          
@@ -289,7 +290,7 @@ Example:
 **Expects**
 - Authenticated Request
 - Method: `POST`
-- Endpoint: `/api/posts/update?post=<post_id>`
+- Endpoint: `/api/posts/update/post=<post_id>`
 
 **Provides**
 - The JSON object for success or error message.
@@ -318,7 +319,7 @@ Example:
 **Expects**
 - Authenticated Request
 - Method: DELETE
-- Endpoint: /api/posts/delete?id=<post_id>
+- Endpoint: /api/posts/delete/post=<post_id>
 
 **Provides**
 - The JSON object for success or error message.
@@ -345,7 +346,7 @@ This method deletes an existing record of multiple posts. If records does not ex
 **Expects**
 - Authenticated Request
 - Method: `DELETE`
-- Endpoint: `/api/posts/delete?id=1&id=2&id=3`
+- Endpoint: `/api/posts/delete/id=1&id=2&id=3`
 
 **Provides**
 - The JSON object for success or error message.
@@ -375,7 +376,7 @@ Example:
 **Expects**
  - Authenticated Request
  - Method: DELETE
- - Endpoint: /api/posts/delete?id=<post_id>
+ - Endpoint: /api/posts/delete/id=<post_id>
 
 **Provides**
  - The JSON object for success or error message.
@@ -414,7 +415,7 @@ This method provides a listing of posts from the database based on the range of 
 **Expects**
 - Authenticated request
 - Method: `GET`
-- Endpoint: `/api/posts/list?userid=<user_id>&from=201710301200&to=201710301400`
+- Endpoint: `/api/posts/list/userid=<user_id>&from=201710301200&to=201710301400`
 
 **Provides**
 - List of all posts in the system for a given user which are within the range of dates specified in FROM and TO.
@@ -472,7 +473,7 @@ This method deletes an existing session when the user logs out or upon expiry of
 **Expects**
 - Authenticated request
 - Method: `DELETE`
-- Endpoint: `/api/sessions/delete?id=<session_id>`
+- Endpoint: `/api/sessions/delete/id=<session_id>`
 
 **Provides**
 - A success message if session is successfully deleted or returns an error message.
