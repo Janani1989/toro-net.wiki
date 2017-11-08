@@ -468,7 +468,7 @@ RESPONSE OBJECT:
 
 ## Delete Session
  
-This method deletes an existing session when the user logs out or upon expiry of session time. If the session Id is malformed 400 ( Bad Request) is returned, If the session Id does not exist or already expired, a 200 is still returned but no action is taken.
+This method deletes an existing session when the user logs out or upon expiry of session time. If the session Id is malformed '400' ( Bad Request) is returned, If the session Id does not exist or already expired, a '200' is still returned but no action is taken.
 
 **Expects**
 - Authenticated request
