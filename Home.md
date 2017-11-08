@@ -182,7 +182,7 @@ Example:
 ```
 ## Delete Single
 
-This method deletes an existing record of a user. If record does not exist then returns 204(No Content) or returns 200(OK) when successful.
+This method deletes an existing record of a user. If record does not exist then returns '204'(No Content) or returns '200'(OK) when successful.
    
 **Expects**
 - Authenticated Request
