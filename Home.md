@@ -82,7 +82,7 @@ Example:
 ```
 
 ## Create Single
-This method generates a record for the user in the database. Returns 201(Created) if successful, `406` (Not acceptable) or `500` (Internal Server Error), `507` (Insufficient Storage Error) otherwise.
+This method generates a record for the user in the database. Returns `201`(Created) if successful, `406` (Not acceptable) or `500` (Internal Server Error), `507` (Insufficient Storage Error) otherwise.
 
 **Expects**
 - Authenticated request
@@ -254,7 +254,7 @@ RESPONSE OBJECT:
 ```    
 ## Read Post   
         
-     This method provides the record of a single post. If none exist, then return 204(No Content) or return 302(Found).
+     This method provides the record of a single post. If none exist, then return `204`(No Content) or return `302`(Found).
         
 **Expects**
   
@@ -285,7 +285,7 @@ Example:
 
 ## Update Post
 
-    This method updates an existing record of a post. If none exists returns 204(No Content) if success, returns 200(OK), or if not authorized 401(Unauthorized).
+    This method updates an existing record of a post. If none exists returns `204`(No Content) if success, returns `200`(OK), or if not authorized `401`(Unauthorized).
     
 **Expects**
 - Authenticated Request
@@ -314,7 +314,7 @@ Example:
 ```         
    
 ## Delete Post
-    This method deletes an existing record of a post. If record does not exist then returns 204(No Content), returns `200`(OK) when successful, or if not authorized `401`(Unauthorized).
+    This method deletes an existing record of a post. If record does not exist then returns `204`(No Content), returns `200`(OK) when successful, or if not authorized `401`(Unauthorized).
 
 **Expects**
 - Authenticated Request
@@ -341,7 +341,7 @@ Example:
 ```
 ## Deleting Multiple Posts
 
-This method deletes an existing record of multiple posts. If records does not exist then returns `204`(No Content), returns `200`(OK) when successful, or if not authorized 401(Unauthorized).
+This method deletes an existing record of multiple posts. If records does not exist then returns `204`(No Content), returns `200`(OK) when successful, or if not authorized `401`(Unauthorized).
 
 **Expects**
 - Authenticated Request
