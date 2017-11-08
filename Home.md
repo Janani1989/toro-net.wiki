@@ -213,7 +213,7 @@ Example:
 
 ## Create Post
         
- This method generates a record for a post in the database. Returns 201(Created) if successful, 406 (Not acceptable), 500 (Internal Server Error), 507 (Insufficient Storage Error), 413 (Payload Too Large) if content exceeds limits, 415 (Unsupported Media Type) if user inserts unknown characters.  
+ This method generates a record for a post in the database. Returns `201`(Created) if successful, `406` (Not acceptable), `500` (Internal Server Error), `507` (Insufficient Storage Error), `413` (Payload Too Large) if content exceeds limits, `415` (Unsupported Media Type) if user inserts unknown characters.  
    
 **Expects**
 - Authenticated Request
@@ -314,7 +314,7 @@ Example:
 ```         
    
 ## Delete Post
-    This method deletes an existing record of a post. If record does not exist then returns 204(No Content), returns 200(OK) when successful, or if not authorized 401(Unauthorized).
+    This method deletes an existing record of a post. If record does not exist then returns 204(No Content), returns `200`(OK) when successful, or if not authorized `401`(Unauthorized).
 
 **Expects**
 - Authenticated Request
@@ -341,7 +341,7 @@ Example:
 ```
 ## Deleting Multiple Posts
 
-This method deletes an existing record of multiple posts. If records does not exist then returns 204(No Content), returns 200(OK) when successful, or if not authorized 401(Unauthorized).
+This method deletes an existing record of multiple posts. If records does not exist then returns `204`(No Content), returns `200`(OK) when successful, or if not authorized 401(Unauthorized).
 
 **Expects**
 - Authenticated Request
@@ -371,7 +371,7 @@ Example:
 
 ## List all Posts based on keyword search
         
-     This method provides a list of all posts that contain the keyword used for searching. If none exist, then return 204(No Content) or return 302(Found).
+     This method provides a list of all posts that contain the keyword used for searching. If none exist, then return `204`(No Content) or return `302`(Found).
         
 **Expects**
  - Authenticated Request
