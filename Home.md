@@ -158,7 +158,7 @@ This method updates an existing record of a user. If none exists returns `204` o
 **Expects**
 - Authenticated request
 - Method : `POST`
-- Endpoint: `/api/users/update/uuid`
+- Endpoint: `/api/users/update/<uuid>`
 
 **Provides**
 - The json object for action successful or error message if update couldn't be performed.
@@ -187,7 +187,7 @@ This method deletes an existing record of a user. If record does not exist then 
 **Expects**
 - Authenticated Request
 - Method: `DELETE`
-- Endpoint: `/api/users/delete/uuid`
+- Endpoint: `/api/users/delete/<uuid>`
 
 **Provides**
 - The JSON object for success or error message.
@@ -415,7 +415,7 @@ This method provides a listing of posts from the database based on the range of 
 **Expects**
 - Authenticated request
 - Method: `GET`
-- Endpoint: `/api/posts/list/userid=<user_id>&from=201710301200&to=201710301400`
+- Endpoint: `/api/posts/list/userid=<uuid>&from=201710301200&to=201710301400`
 
 **Provides**
 - List of all posts in the system for a given user which are within the range of dates specified in FROM and TO.
